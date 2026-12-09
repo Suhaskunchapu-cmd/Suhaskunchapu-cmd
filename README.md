@@ -1,23 +1,37 @@
 # Hi, I'm Suhas Kunchapu 👋
 
-**Robotics & Mechanical Design Engineer** · Coventry, UK · Open to relocating anywhere in the UK
+**Robotics & Mechanical Design Engineer** · MSc Robotics & Autonomous Systems (Aston University) · Coventry, UK
 
-MSc Robotics & Autonomous Systems (Aston University) · BTech Robotics & Automation (Jain University)
+I design and build robots, from CAD to working hardware: mechanical design in SolidWorks and Fusion 360, 3D printing, wiring, and testing real prototypes.
 
-I design and build robots — from SolidWorks CAD through assembly, wiring, sensor integration and testing.
+🌐 **Portfolio:** [suhaskunchapu-cmd.github.io](https://suhaskunchapu-cmd.github.io)
+💼 **LinkedIn:** [linkedin.com/in/suhas-jaswanth-kunchapu-6054ab197](https://linkedin.com/in/suhas-jaswanth-kunchapu-6054ab197)
+📧 **Email:** ksuhasjaswanth@gmail.com
 
-## 🔧 Skills
-- **CAD & Design:** SolidWorks, Fusion 360, design for manufacture, rapid prototyping, 3D printing
-- **Robotics:** Autonomous mobile robots, LiDAR, IMU, ultrasonic sensors, A* path planning, ROS (working knowledge)
-- **Electronics & Controls:** Arduino, Raspberry Pi, motor drivers, wiring, fault finding, PLC (Siemens TIA Portal)
-- **Programming:** Python, C/C++, MATLAB/Simulink
+---
 
-## 🤖 Projects
-- **ARJUNA – first prototype** — Founding member of the graduate robotics venture that became Newrro; designed, built and wired the first ARJUNA autonomous mobile robot prototype.
-- **Autonomous Food Delivery Robot** — BTech team project: 4WD indoor robot with A* path planning, ultrasonic obstacle avoidance, gyroscope and camera.
-- **Universal Robotic Gripper** — MSc project: Arduino-controlled gripper reaching 90% gripping accuracy.
-- **LiDAR-Based Mapping Robot** — MSc project: 2D LiDAR integration with obstacle detection up to ~8 m.
+## 🔧 Projects
 
-## 📫 Contact
-- LinkedIn: [linkedin.com/in/suhas-kunchapu](https://linkedin.com/in/suhas-kunchapu)
-- Email: ksuhasjaswanth@gmail.com
+### ☕ [Universal Robotic Gripper](https://github.com/Suhaskunchapu-cmd/universal-robotic-gripper)
+*MSc dissertation · Aston University · 2024*
+A soft gripper that picks up almost any shape: a latex membrane filled with coffee grounds moulds around an object, then a vacuum jams the grains solid. Designed in Fusion 360 to mount on a Kinova robotic arm and 3D printed in PETG. **100 grip cycles with only a 3.5% drop in grip force, built for about £145.**
+
+### 🍽️ [Autonomous Food Delivery Robot](https://github.com/Suhaskunchapu-cmd/autonomous-food-delivery-robot)
+*BTech final-year team project · 2022*
+An indoor robot that delivers food from the kitchen to a table using A* path planning and ultrasonic obstacle detection. I built the chassis and 4-wheel drive, wired the motors and sensors to the Raspberry Pi and Arduino, and tested it in a mock-up restaurant.
+
+### 🤖 ARJUNA – first prototype
+*Graduate robotics venture (later Newrro) · 2022–2023*
+Designed, built and wired the first prototype of an autonomous mobile robot (SolidWorks CAD, LiDAR and sensor wiring, hardware testing).
+
+---
+
+## 🛠️ Skills
+
+**CAD & design:** SolidWorks · Fusion 360 · design for manufacture · 3D printing (FDM/SLA)
+**Robotics & electronics:** autonomous mobile robots · LiDAR · sensors · Arduino · Raspberry Pi · wiring & fault finding · PLC (Siemens S7 / TIA Portal)
+**Programming:** Python · C/C++ · MATLAB
+
+---
+
+📍 Open to robotics, automation and mechanical design roles across the UK.
